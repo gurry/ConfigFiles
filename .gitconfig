@@ -20,6 +20,7 @@
 	dwc = diff --color-words --cached
 	gni = grep -n -i
 	lg1 = log -1 --oneline  --date=short --pretty=format:'%C(green)%h %Creset%ad%Cgreen%<(14,trunc) %aN %Creset%s'
+    lgg =  git log --oneline --decorate --graph 
 [log]
 	decorate = short
 [push]

@@ -1,5 +1,6 @@
 [alias]
 	cm = commit
+	cma = commit --amend --no-edit
 	co = checkout
 	st = status
 	br = branch
@@ -7,7 +8,7 @@
 	dt = difftool
 	tc = !tc.py
 	lg = log -10 --oneline  --date=short --pretty=format:'%C(green)%h %Creset%ad%Cgreen%<(14,trunc) %aN %Creset%s'
-	mgff = merge --no-commit
+	mgff = merge --ff-only --no-commit
 	dtc = difftool --cached
 	po = push origin
 	pr = pull --rebase
@@ -34,5 +35,3 @@
 [pull]
 	ff = only
 	rebase = true
-[includeIf "gitdir:~/code/personal/"]
-    path = ~/code/personal/.gitconfig
